@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "bundle_tag": "fw-bundle_prod-20261202.1",
+  "release_class": "prod",
+  "generated_at": "2026-12-03T00:36:20Z",
+  "images": [
+    {
+      "target": "v5_stm32u575",
+      "version": "v0.2.0-rc.19",
+      "asset": "v5_stm32u575-fw-bundle_prod-20261202.1.s.bin",
+      "path": "fw-bundle_prod-20261202.1/v5_stm32u575-fw-bundle_prod-20261202.1.s.bin",
+      "sha256": "420085e68c9ca6b78d29c38a91e6eaa24e9321a5aaec71bd9646fcc87f56499c",
+      "size_bytes": 484448
+    },
+    {
+      "target": "v5_nRF9151",
+      "version": "v0.2.0-rc.10",
+      "asset": "v5_nRF9151-fw-bundle_prod-20261202.1.s.bin",
+      "path": "fw-bundle_prod-20261202.1/v5_nRF9151-fw-bundle_prod-20261202.1.s.bin",
+      "sha256": "9159fb96c773e88d605acaf224040425f65bfb5517bee14f01faeb33ae703c36",
+      "size_bytes": 234708
+    },
+    {
+      "target": "v5_nRF9151_ns",
+      "version": "v0.2.0-rc.10",
+      "asset": "v5_nRF9151-fw-bundle_prod-20261202.1_ns.s.bin",
+      "path": "fw-bundle_prod-20261202.1/v5_nRF9151-fw-bundle_prod-20261202.1_ns.s.bin",
+      "sha256": "5cdd8f4a6b3b39a687b008615b4695cef385d1c887887e184234b9e3c5c1acb9",
+      "size_bytes": 234522
+    },
+    {
+      "target": "v5_esp32c3",
+      "version": "v0.2.0-rc.11",
+      "asset": "v5_esp32c3-fw-bundle_prod-20261202.1.s.bin",
+      "path": "fw-bundle_prod-20261202.1/v5_esp32c3-fw-bundle_prod-20261202.1.s.bin",
+      "sha256": "d853dcbefc01ff1beaf82955d16cf2b61c011cba3d21869caf449b76e7343379",
+      "size_bytes": 135268
+    }
+  ]
+}
